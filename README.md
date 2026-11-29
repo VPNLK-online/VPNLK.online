@@ -11,7 +11,7 @@
 [![Get Serendib Ray on Google Play](https://img.shields.io/badge/Google_Play-Serendib_Ray-1d4ed8?style=for-the-badge&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=dev.dinith.serendibray.serendibray)
 [![Join the Telegram group](https://img.shields.io/badge/Telegram-Join_the_group-229ED9?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/vpnlkV2ray)
 
-![VMess on this page](https://img.shields.io/badge/VMess%20on%20this%20page-13-0f766e?style=flat-square) ![Last changed](https://img.shields.io/badge/Last%20changed-29%20Nov%202026%2C%2015%3A27%20UTC-2563eb?style=flat-square)
+![VMess on this page](https://img.shields.io/badge/VMess%20on%20this%20page-13-0f766e?style=flat-square) ![Last changed](https://img.shields.io/badge/Last%20changed-29%20Nov%202026%2C%2016%3A25%20UTC-2563eb?style=flat-square)
 
 </div>
 
@@ -21,7 +21,7 @@ A **free VMess config list** from [**VPNLK.online**](https://vpnlk.online/), upd
 
 **🌐 Working servers on vpnlk.online**
 
-### [VLESS 745](https://vpnlk.online/type/vless) &nbsp;|&nbsp; [VMess 218](https://vpnlk.online/type/vmess) &nbsp;|&nbsp; [Trojan 1](https://vpnlk.online/type/trojan) &nbsp;|&nbsp; [Shadowsocks 205](https://vpnlk.online/type/shadowsocks)
+### [VLESS 738](https://vpnlk.online/type/vless) &nbsp;|&nbsp; [VMess 218](https://vpnlk.online/type/vmess) &nbsp;|&nbsp; [Trojan 1](https://vpnlk.online/type/trojan) &nbsp;|&nbsp; [Shadowsocks 205](https://vpnlk.online/type/shadowsocks)
 
 [VMess configs](#-latest-free-vmess-configs) &nbsp;•&nbsp;
 [Subscription link](#-free-vmess-subscription-link) &nbsp;•&nbsp;
@@ -59,7 +59,7 @@ https://raw.githubusercontent.com/VPNLK-online/VPNLK.online/main/configs/vmess-s
 
 ## 🚀 Latest free VMess configs
 
-**13 free VMess configs** on this page &nbsp;·&nbsp; last changed **29 Nov 2026, 15:27 UTC**
+**13 free VMess configs** on this page &nbsp;·&nbsp; last changed **29 Nov 2026, 16:25 UTC**
 
 > 🌐 This page shows **13**. The website lists **218 working VMess servers**: **[see them all on vpnlk.online/type/vmess](https://vpnlk.online/type/vmess)**
 
@@ -309,4 +309,4 @@ Read more: [are free V2Ray configs safe?](https://vpnlk.online/guides/are-free-v
 
 </div>
 
-<!-- content-digest: a8074fb83b94f057fb1c043410ba635f7603f2155c850568a674d96f347085d0 -->
+<!-- content-digest: 945712bcca18092aee4bdf92dd518af15c6f61928ca832e236c99ec7deda14ff -->
