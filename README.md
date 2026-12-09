@@ -11,7 +11,7 @@
 [![Get Serendib Ray on Google Play](https://img.shields.io/badge/Google_Play-Serendib_Ray-1d4ed8?style=for-the-badge&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=dev.dinith.serendibray.serendibray)
 [![Join the Telegram group](https://img.shields.io/badge/Telegram-Join_the_group-229ED9?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/vpnlkV2ray)
 
-![VMess on this page](https://img.shields.io/badge/VMess%20on%20this%20page-13-0f766e?style=flat-square) ![Last changed](https://img.shields.io/badge/Last%20changed-08%20Dec%202026%2C%2023%3A43%20UTC-2563eb?style=flat-square)
+![VMess on this page](https://img.shields.io/badge/VMess%20on%20this%20page-12-0f766e?style=flat-square) ![Last changed](https://img.shields.io/badge/Last%20changed-09%20Dec%202026%2C%2000%3A44%20UTC-2563eb?style=flat-square)
 
 </div>
 
@@ -21,7 +21,7 @@ A **free VMess config list** from [**VPNLK.online**](https://vpnlk.online/), upd
 
 **🌐 Working servers on vpnlk.online**
 
-### [VLESS 755](https://vpnlk.online/type/vless) &nbsp;|&nbsp; [VMess 436](https://vpnlk.online/type/vmess) &nbsp;|&nbsp; [Trojan 8](https://vpnlk.online/type/trojan) &nbsp;|&nbsp; [Shadowsocks 221](https://vpnlk.online/type/shadowsocks)
+### [VLESS 1536](https://vpnlk.online/type/vless) &nbsp;|&nbsp; [VMess 564](https://vpnlk.online/type/vmess) &nbsp;|&nbsp; [Trojan 32](https://vpnlk.online/type/trojan) &nbsp;|&nbsp; [Shadowsocks 330](https://vpnlk.online/type/shadowsocks)
 
 [VMess configs](#-latest-free-vmess-configs) &nbsp;•&nbsp;
 [Subscription link](#-free-vmess-subscription-link) &nbsp;•&nbsp;
@@ -59,14 +59,14 @@ https://raw.githubusercontent.com/VPNLK-online/VPNLK.online/main/configs/vmess-s
 
 ## 🚀 Latest free VMess configs
 
-**13 free VMess configs** on this page &nbsp;·&nbsp; last changed **08 Dec 2026, 23:43 UTC**
+**12 free VMess configs** on this page &nbsp;·&nbsp; last changed **09 Dec 2026, 00:44 UTC**
 
-> 🌐 This page shows **13**. The website lists **436 working VMess servers**: **[see them all on vpnlk.online/type/vmess](https://vpnlk.online/type/vmess)**
+> 🌐 This page shows **12**. The website lists **564 working VMess servers**: **[see them all on vpnlk.online/type/vmess](https://vpnlk.online/type/vmess)**
 
-<sub>🇸🇬 Singapore <b>13</b></sub>
+<sub>🇸🇬 Singapore <b>12</b></sub>
 
 <details>
-<summary><b>📋 Copy all 13 configs at once</b></summary>
+<summary><b>📋 Copy all 12 configs at once</b></summary>
 
 ```text
 vmess://eyJhZGQiOiIxNDkuODguMjMuMjAyIiwiYWlkIjowLCJob3N0IjoiMTQ5Ljg4LjIzLjIwMiIsImlkIjoiZjhjOGRjM2QtMGQzNy00NmIwLThiMzQtYTcyMzI4ODJmY2ZlIiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBvcnQiOiIxODAwMCIsInBzIjoi8J+HuPCfh6wgVlBOTEsub25saW5lIHwgU2luZ2Fwb3JlICMwMSIsInNuaSI6IjE0OS44OC4yMy4yMDIiLCJ0bHMiOiIiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0=
@@ -81,7 +81,6 @@ vmess://eyJhZGQiOiIxNDkuODguMjMuMjA3IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhv
 vmess://eyJhZGQiOiIxNDkuODguMjMuMjA3IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6ImY4YzhkYzNkLTBkMzctNDZiMC04YjM0LWE3MjMyODgyZmNmZSIsIm5ldCI6InRjcCIsInBhdGgiOiIvIiwicG9ydCI6IjE4MDAwIiwicHMiOiLwn4e48J+HrCBWUE5MSy5vbmxpbmUgfCBTaW5nYXBvcmUgIzEwIiwic2N5IjoiYXV0byIsInNuaSI6IiIsInRscyI6IiIsInR5cGUiOiJub25lIiwidiI6IjIifQ==
 vmess://eyJ2IjpudWxsLCJwcyI6IvCfh7jwn4esIFZQTkxLLm9ubGluZSB8IFNpbmdhcG9yZSAjMTEiLCJhZGQiOiIxNDkuODguMjMuMjAyIiwicG9ydCI6MTgwMDAsImlkIjoiZjhjOGRjM2QtMGQzNy00NmIwLThiMzQtYTcyMzI4ODJmY2ZlIiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjpudWxsLCJob3N0IjoiIiwiYWxwbiI6bnVsbCwicGF0aCI6Ii8iLCJ0bHMiOiJub25lIiwic25pIjpudWxsLCJmcCI6bnVsbCwibmFtZSI6IlNHIPCfh7jwn4esIHwgQFJheWRpa2FseCB8IDhFRUUwOSJ9
 vmess://eyJhZGQiOiIxNDkuODguMjMuMjAyIiwiYWlkIjoiMCIsImhvc3QiOiIiLCJpZCI6ImY4YzhkYzNkLTBkMzctNDZiMC04YjM0LWE3MjMyODgyZmNmZSIsIm5hdGlvbiI6IiIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwb3J0IjoiMTgwMDAiLCJwcyI6IvCfh7jwn4esIFZQTkxLLm9ubGluZSB8IFNpbmdhcG9yZSAjMTIiLCJzY3kiOiJhdXRvIiwic2VydmVyUG9ydCI6MCwic25pIjoiIiwidGxzIjoiIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiIsInNraXAtY2VydC12ZXJpZnkiOnRydWV9
-vmess://eyJhZGQiOiJuZXdzLnpvb20udXMiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImhvc3QiOiJtYXRyaXgucGhvbmljc2luZGlhLm1vYmkiLCJpZCI6ImJkNjdmY2QyLWVjMzQtNDBhNi1hYWM2LTY3NzMxZjJkNzAxMSIsIm5ldCI6IndzIiwicGF0aCI6Ii8iLCJwb3J0IjoiODQ0MyIsInBzIjoi8J+HuPCfh6wgVlBOTEsub25saW5lIHwgU2luZ2Fwb3JlICMxMyIsInNjeSI6ImF1dG8iLCJzbmkiOiJtYXRyaXgucGhvbmljc2luZGlhLm1vYmkiLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoiIiwidiI6IjIifQ==
 ```
 
 </details>
@@ -198,15 +197,6 @@ vmess://eyJhZGQiOiIxNDkuODguMjMuMjAyIiwiYWlkIjoiMCIsImhvc3QiOiIiLCJpZCI6ImY4Yzhk
 
 </details>
 
-<details>
-<summary><b>#13</b>&nbsp; 🇸🇬 <b>Singapore</b> &nbsp;·&nbsp; <code>ws</code> <code>TLS</code> &nbsp;·&nbsp; port <code>8443</code> &nbsp;·&nbsp; ⚡ 499 Mbps &nbsp;·&nbsp; 📶 9 ms</summary>
-
-```text
-vmess://eyJhZGQiOiJuZXdzLnpvb20udXMiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImhvc3QiOiJtYXRyaXgucGhvbmljc2luZGlhLm1vYmkiLCJpZCI6ImJkNjdmY2QyLWVjMzQtNDBhNi1hYWM2LTY3NzMxZjJkNzAxMSIsIm5ldCI6IndzIiwicGF0aCI6Ii8iLCJwb3J0IjoiODQ0MyIsInBzIjoi8J+HuPCfh6wgVlBOTEsub25saW5lIHwgU2luZ2Fwb3JlICMxMyIsInNjeSI6ImF1dG8iLCJzbmkiOiJtYXRyaXgucGhvbmljc2luZGlhLm1vYmkiLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoiIiwidiI6IjIifQ==
-```
-
-</details>
-
 ---
 
 ## 📱 Serendib Ray: free V2Ray VPN app for Android
@@ -309,4 +299,4 @@ Read more: [are free V2Ray configs safe?](https://vpnlk.online/guides/are-free-v
 
 </div>
 
-<!-- content-digest: e8f6fd33346c500dca6f45295c8447477a0905bf4aed7c2fe3c2a23083d33d11 -->
+<!-- content-digest: c5928e56d248f5aa0ac6b63e4eaa29c16b7a79e6ad9f7c61e6459afa8b0caaaa -->
