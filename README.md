@@ -11,7 +11,7 @@
 [![Get Serendib Ray on Google Play](https://img.shields.io/badge/Google_Play-Serendib_Ray-1d4ed8?style=for-the-badge&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=dev.dinith.serendibray.serendibray)
 [![Join the Telegram group](https://img.shields.io/badge/Telegram-Join_the_group-229ED9?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/vpnlkV2ray)
 
-![VMess on this page](https://img.shields.io/badge/VMess%20on%20this%20page-2-0f766e?style=flat-square) ![Last changed](https://img.shields.io/badge/Last%20changed-26%20Dec%202026%2C%2023%3A45%20UTC-2563eb?style=flat-square)
+![VMess on this page](https://img.shields.io/badge/VMess%20on%20this%20page-2-0f766e?style=flat-square) ![Last changed](https://img.shields.io/badge/Last%20changed-27%20Dec%202026%2C%2000%3A15%20UTC-2563eb?style=flat-square)
 
 </div>
 
@@ -21,7 +21,7 @@ A **free VMess config list** from [**VPNLK.online**](https://vpnlk.online/), upd
 
 **🌐 Working servers on vpnlk.online**
 
-### [VLESS 1784](https://vpnlk.online/type/vless) &nbsp;|&nbsp; [VMess 3399](https://vpnlk.online/type/vmess) &nbsp;|&nbsp; [Trojan 32](https://vpnlk.online/type/trojan) &nbsp;|&nbsp; [Shadowsocks 1413](https://vpnlk.online/type/shadowsocks)
+### [VLESS 2568](https://vpnlk.online/type/vless) &nbsp;|&nbsp; [VMess 3845](https://vpnlk.online/type/vmess) &nbsp;|&nbsp; [Trojan 35](https://vpnlk.online/type/trojan) &nbsp;|&nbsp; [Shadowsocks 1751](https://vpnlk.online/type/shadowsocks)
 
 [VMess configs](#-latest-free-vmess-configs) &nbsp;•&nbsp;
 [Subscription link](#-free-vmess-subscription-link) &nbsp;•&nbsp;
@@ -59,9 +59,9 @@ https://raw.githubusercontent.com/VPNLK-online/VPNLK.online/main/configs/vmess-s
 
 ## 🚀 Latest free VMess configs
 
-**2 free VMess configs** on this page &nbsp;·&nbsp; last changed **26 Dec 2026, 23:45 UTC**
+**2 free VMess configs** on this page &nbsp;·&nbsp; last changed **27 Dec 2026, 00:15 UTC**
 
-> 🌐 This page shows **2**. The website lists **3,399 working VMess servers**: **[see them all on vpnlk.online/type/vmess](https://vpnlk.online/type/vmess)**
+> 🌐 This page shows **2**. The website lists **3,845 working VMess servers**: **[see them all on vpnlk.online/type/vmess](https://vpnlk.online/type/vmess)**
 
 <sub>🇸🇬 Singapore <b>2</b></sub>
 
@@ -199,4 +199,4 @@ Read more: [are free V2Ray configs safe?](https://vpnlk.online/guides/are-free-v
 
 </div>
 
-<!-- content-digest: fd3a2841f43f0e0d304205cfddcde9d1636f8d3f805824f2b3182d515effc706 -->
+<!-- content-digest: 248c86dba971205c9ef7a4a461e389e7b364526449040e8a5324c4be5ecb40b2 -->
